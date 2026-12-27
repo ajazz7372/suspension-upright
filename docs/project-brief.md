@@ -1,5 +1,9 @@
 # Project Brief — Suspension Upright (Steering Knuckle) Design
 
+
+## Main Aim
+Lightweight by design, reliable by validation.
+
 ## Purpose
 Design and validate a front suspension upright for a Formula Student car,
 end to end: requirements, kinematics, load cases, CAD, FEA, DFMEA,

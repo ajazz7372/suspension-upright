@@ -1,5 +1,8 @@
 # Chassis Brief — Formula Student Spaceframe (Design & Analysis Study)
 
+## Main Aim
+Lightweight by design, reliable by validation.
+
 Status: simplified design study, rules-aware, not built.
 Modelling first; FEA analysis after upright FEA baseline,
 so FEA method transfers from the upright project.
